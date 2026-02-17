@@ -1,0 +1,20 @@
+Qodo (formerly Codium) is an AI code review platform that uses AI to help create and improve software quality throughout its development lifecycle .[1][2][3][4] It adds an automated, context-aware review layer in a software developer’s code editor/IDE (integrated development environment), pull requests (also known as “merge requests”), CI/CD, and Git workflows (GitHub, GitLab).
+
+Qodo, originally founded as CodiumAI in 2022 by Itamar Friedman, formerly Alibaba Group’s Director in their Israeli AI Lab, Dedy Kredo who previously led product and data science teams at Exploriem and VMware. By 2025, the company grew to employ 100 people across Israel, the U.S., and Europe.[5]
+
+Qodo focuses on AI code review and enforcing code quality in multi-repo environments, helping large, distributed teams ship software faster and more reliably.  
+
+The company has received notability and coverage from mainstream media including WSJ,[6] Bloomberg,[7] TechCrunch[8] and Inc.[9] among others.[10][11][12][13] Qodo was named among AI Disruptors 60 list on TechCrunch [14], recognized by NVIDIA[15] and Anthropic [16], and named a visionary in the 2025 Gartner Magic Quadrant for AI coding assistants[17].
+
+Among Qodo’s enterprise customers are Monday.com, Ford (motor company), Intuit and more [18][19].
+
+Qodo’s products provide AI-assisted automated code review and code quality tooling for software engineering teams maintaining large or fast-changing codebases [14][20]. The platform runs as an IDE plugin [21], command-line tool and integrations with GitHub and GitLab [22], creating a dedicated review layer that applies the same checks to local edits, pull requests and CI pipelines. Its agents use multi-repository context to evaluate the impact of each change, enforce organisation-specific standards and generate review comments, tests and maintenance updates such as documentation or changelogs.
+
+Qodo's products combine AI code review, code quality, and SDLC governance in one platform to help organizations move fast with AI [23].
+
+Qodo previously marketed separate products called Qodo Merge, Qodo Gen, Qodo Command, and Qodo Aware, but these names are no longer in use [24]. Their functionality has been unified into the core Qodo AI Code Review Platform as the Git plugin (AI code review for pull requests)[25], IDE plugin (context-aware coding assistance )[21], CLI plugin (terminal-based AI agents)[26], and the Context Engine (multi-repo codebase intelligence)[27].
+
+Qodo 2.0 was released in February 2026, introducing a multi-agent code review architecture and an expanded context engine that looks at pull request history in addition to codebase context [28]. The release included a new AI code review benchmark, in which Qodo showed the highest recall and overall F1 score among tested tools[29].
+
+Qodo's early funding included investments from TLV Partners,[30] Vine Ventures, and angel investors OpenAI, and VMware. In 2023, the company raised $11 million in seed funding. In 2024, Qodo completed a $40 million [31] Series A funding round led by Susa Ventures and Square Peg, with additional contributions from Firestreak Ventures, ICON Continuity Fund, and previous investors TLV Partners and Vine Ventures.[32] As of late 2025, Qodo continues to be privately held and has been recognized by Gartner among the top-funded startups in domain-specialized agentic AI for code review.[33]
+
